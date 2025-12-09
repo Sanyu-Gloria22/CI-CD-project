@@ -1,0 +1,20 @@
+# Name of the workflow
+name: Hello world Workflow
+
+# Events that trigger this workflow
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master, staging]
+
+# Jobs to run
+jobs:
+  greet:
+  # the type of runner to use e.g windows, Ubuntu, mac
+    runs-on: Ubuntu latest
+    # steps to execut in this job
+    steps:
+      # Run a single line command
+      - name: Hello
+        run: echo "Hello World!"
